@@ -1,54 +1,52 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>My Portfolio</title>
+    <title>Travel Destination Guide</title>
 </head>
 <body>
 
-  <h1>My Portfolio</h1>
+<h1>Travel Destination Guide</h1>
 
-  <p>Name: Chanti Chitra Rekha</p>
-  <p>Course: HTML Basics</p>
+<p>Choose a destination</p>
 
-  <h2>My Projects</h2>
+<button>
+    <a href="https://en.wikipedia.org/wiki/France" target="_blank">France</a>
+</button>
 
-  <ol>
-    <li>
-      <a href="project1-multimedia/index.html">
-        Project 1 – Multimedia Web Page
-      </a>
-    </li>
+<button>
+    <a href="https://en.wikipedia.org/wiki/Japan" target="_blank">Japan</a>
+</button>
 
-    <li>
-      <a href="project2-portfolio/index.html">
-        Project 2 – Portfolio
-      </a>
-    </li>
+<button>
+    <a href="https://en.wikipedia.org/wiki/India" target="_blank">India</a>
+</button>
 
-    <li>
-      <a href="project3-registrationform/index.html">
-        Project 3 – Registration Form
-      </a>
-    </li>
+<hr>
 
-    <li>
-      <a href="project4-table/index.html">
-        Project 4 – Table
-      </a>
-    </li>
+<h2>Location Preview</h2>
 
-    <li>
-      <a href="project5-iframe/index.html">
-        Project 5 – Iframe
-      </a>
-    </li>
+<iframe 
+    src="https://www.google.com/maps?q=paris&output=embed"
+    width="400"
+    height="300">
+</iframe>
 
-    <li>
-      <a href="project6-travel/index.html">
-        Project 6 – Travel Website
-      </a>
-    </li>
-  </ol>
+<hr>
+
+<h2 id="contact">Contact Us</h2>
+
+<form>
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Message:</label><br>
+    <textarea rows="5" cols="30" required></textarea><br><br>
+
+    <button type="submit">Send Message</button>
+</form>
 
 </body>
 </html>
